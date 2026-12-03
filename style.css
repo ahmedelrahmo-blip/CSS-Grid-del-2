@@ -17,7 +17,7 @@ header {
 .main{
     display: flex;
     flex-direction: row;
-    height: 550px;
+    height: 750px;
 }
 
     nav {
