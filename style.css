@@ -1,0 +1,42 @@
+body {
+    margin: 15; 
+    font-family: sans-serif;
+}
+
+header {
+    display: flex ;
+    justify-content: center;
+    align-items: center;
+    background-color: #4CAF50;
+    height: 70px;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+}
+
+.main{
+    display: flex;
+    flex-direction: row;
+    height: 550px;
+}
+
+    nav {
+        background-color: 	#F0F0F0;
+        width: 100px;
+        padding: 15px;
+    }
+
+section{
+    width: 100px;
+    padding: 15px;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #4CAF50;
+    height: 70px;
+    font-weight: bold;
+    color: white;
+}
